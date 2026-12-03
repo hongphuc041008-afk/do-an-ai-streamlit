@@ -11,7 +11,7 @@ st.set_page_config(
 )
 
 # 🔑 Groq API Key của bạn
-GROQ_API_KEY ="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"
+GROQ_API_KEY ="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"
 
 # Custom CSS giao diện Ombre
 st.markdown("""
